@@ -4,7 +4,7 @@
 
 Desenvolvemos agentes de IA auditáveis, integrações baseadas em padrões abertos de interoperabilidade e engenharia de dados de alta confiabilidade — para que cada recomendação seja rastreável, explicável e submetida à decisão humana.
 
-[Site institucional](https://vetor-ia.vercel.app) · Brasília, DF · Empresa Simples de Inovação (Inova Simples)
+[Site institucional](https://vetoraplicada.com.br) · Brasília, DF · Empresa Simples de Inovação (Inova Simples)
 
 ---
 
