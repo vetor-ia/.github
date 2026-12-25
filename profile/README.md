@@ -13,7 +13,7 @@ Desenvolvemos agentes de IA auditáveis, integrações baseadas em padrões aber
 | Frente | Foco técnico |
 |---|---|
 | **Agentes de IA Auditáveis** | Automação documental e suporte operacional com citação obrigatória de evidências, rastreabilidade de decisão e fallback determinístico. |
-| **Engenharia de Dados & Interoperabilidade** | Arquiteturas orientadas a padrões abertos (HL7 FHIR, APIs REST, modelagem semântica, terminologias e integração com sistemas legados). |
+| **Engenharia de Dados & Interoperabilidade** | Arquiteturas orientadas a padrões abertos (OpenAPI, APIs REST, modelagem semântica, terminologias e integração com sistemas legados). |
 | **Inteligência Geoespacial & Monitoramento** | Cruzamento territorial, análise ambiental e salas de situação de alta densidade para tomada de decisão. |
 | **Sistemas para Políticas Públicas** | Plataformas escaláveis com foco em transparência, governança de dados e conformidade regulatória. |
 
@@ -21,7 +21,7 @@ Desenvolvemos agentes de IA auditáveis, integrações baseadas em padrões aber
 
 ```mermaid
 flowchart LR
-  A["01 · Fontes & Dados<br/>Bases públicas, sistemas legados,<br/>dados geoespaciais"] --> B["02 · Camada Semântica<br/>HL7 FHIR, APIs REST,<br/>terminologias e ontologias"]
+  A["01 · Fontes & Dados<br/>Bases públicas, sistemas legados,<br/>dados geoespaciais"] --> B["02 · Camada Semântica<br/>OpenAPI, APIs REST,<br/>terminologias e ontologias"]
   B --> C["03 · Agentes Auditáveis<br/>Citação de evidências,<br/>fallback determinístico"]
   C --> D["04 · Decisão Humana<br/>Revisão, validação e<br/>responsabilidade institucional"]
   A -. Trilha de auditoria append-only .-> D
