@@ -23,7 +23,7 @@ Desenvolvemos agentes de IA auditáveis, integrações baseadas em padrões aber
 
 ## Arquitetura
 
-![Diagrama institucional em três camadas: fontes e dados; camada semântica e interoperabilidade; agentes auditáveis e decisão humana, com trilha de auditoria e princípios de governança](../docs/assets/readme/arquitetura-org.png)
+![Diagrama institucional em quatro camadas: fontes e dados; camada semântica e interoperabilidade; agentes auditáveis; decisão humana, com trilha de auditoria separada e princípios de governança](../docs/assets/readme/arquitetura-org.png)
 
 ## Princípios de governança
 
