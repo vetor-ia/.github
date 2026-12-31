@@ -1,39 +1,37 @@
-# Vetor Inteligência Aplicada
+<div align="center">
+
+<img src="../docs/assets/readme/cabecalho-org.png" alt="Vetor Inteligência Aplicada — inteligência aplicada para sistemas críticos dos setores público e privado" width="100%">
 
 **Inteligência aplicada para sistemas críticos dos setores público e privado.**
 
-Desenvolvemos agentes de IA auditáveis, integrações baseadas em padrões abertos de interoperabilidade e engenharia de dados de alta confiabilidade — para que cada recomendação seja rastreável, explicável e submetida à decisão humana.
+<a href="https://vetoraplicada.com.br">Site institucional</a> · Brasília/DF · Empresa Simples de Inovação
 
-[Site institucional](https://vetoraplicada.com.br) · Brasília, DF · Empresa Simples de Inovação (Inova Simples)
+</div>
 
 ---
+
+Desenvolvemos agentes de IA auditáveis, integrações baseadas em padrões abertos de interoperabilidade e engenharia de dados de alta confiabilidade, para que cada recomendação seja rastreável, explicável e submetida à decisão humana.
 
 ## Frentes de atuação
 
-| Frente | Foco técnico |
+| Frente | Foco |
 |---|---|
-| **Agentes de IA Auditáveis** | Automação documental e suporte operacional com citação obrigatória de evidências, rastreabilidade de decisão e fallback determinístico. |
-| **Engenharia de Dados & Interoperabilidade** | Arquiteturas orientadas a padrões abertos (OpenAPI, APIs REST, modelagem semântica, terminologias e integração com sistemas legados). |
-| **Inteligência Geoespacial & Monitoramento** | Cruzamento territorial, análise ambiental e salas de situação de alta densidade para tomada de decisão. |
-| **Sistemas para Políticas Públicas** | Plataformas escaláveis com foco em transparência, governança de dados e conformidade regulatória. |
+| **Agentes de IA auditáveis** | Automação documental e suporte operacional com citação de evidências, rastreabilidade de decisão e retorno determinístico. |
+| **Engenharia de dados e interoperabilidade** | Padrões abertos, APIs, modelagem semântica e integração com sistemas legados. |
+| **Inteligência geoespacial e monitoramento** | Cruzamento territorial, análise ambiental e salas de situação para tomada de decisão. |
+| **Sistemas para políticas públicas** | Plataformas com foco em transparência, governança de dados e conformidade regulatória. |
 
-## Arquitetura operacional
+## Arquitetura
 
-```mermaid
-flowchart LR
-  A["01 · Fontes & Dados<br/>Bases públicas, sistemas legados,<br/>dados geoespaciais"] --> B["02 · Camada Semântica<br/>OpenAPI, APIs REST,<br/>terminologias e ontologias"]
-  B --> C["03 · Agentes Auditáveis<br/>Citação de evidências,<br/>fallback determinístico"]
-  C --> D["04 · Decisão Humana<br/>Revisão, validação e<br/>responsabilidade institucional"]
-  A -. Trilha de auditoria append-only .-> D
-```
+![Diagrama institucional em três camadas: fontes e dados; camada semântica e interoperabilidade; agentes auditáveis e decisão humana, com trilha de auditoria e princípios de governança](../docs/assets/readme/arquitetura-org.png)
 
 ## Princípios de governança
 
-- **Auditabilidade nativa:** toda saída relevante preserva origem dos dados, regras aplicadas e histórico de decisões para revisão independente.
-- **Supervisão humana obrigatória:** a pessoa responsável permanece no controle da decisão final, com registro explícito de justificativas em qualquer override.
-- **Padrões abertos e portabilidade:** arquitetura sem aprisionamento proprietário, pronta para interoperar com bases oficiais e sistemas legados.
-- **Privacidade e LGPD desde a concepção:** segregação estrita entre dados públicos agregados, ambientes sintéticos de demonstração e dados operacionais sensíveis.
+- **Auditabilidade nativa.** Toda saída relevante preserva origem dos dados, regras aplicadas e histórico de decisões.
+- **Supervisão humana obrigatória.** A pessoa responsável permanece no controle da decisão final.
+- **Padrões abertos e portabilidade.** Arquitetura pronta para interoperar com bases oficiais e sistemas legados.
+- **Privacidade e LGPD desde a concepção.** Dados públicos, ambientes de demonstração e dados operacionais sensíveis ficam separados.
 
 ---
 
-**VETOR INTELIGENCIA APLICADA INOVA SIMPLES (I.S.)** · CNPJ `70.889.043/0001-55` · Brasília/DF
+**VETOR INTELIGENCIA APLICADA INOVA SIMPLES (I.S.)** · CNPJ 70.889.043/0001-55 · Brasília/DF · contato@vetoraplicada.com.br
